@@ -68,7 +68,7 @@ python file2video.py decode папка_с_частями restored --password "ф
 
 - Видео получается намного больше файла: по умолчанию 1 МБ данных ≈ 53 секунды видео. Файл 20 МБ ≈ 17 минут видео (~174 МБ на YouTube).
 - Длинные видео YouTube может не принять (лимит зависит от аккаунта). Для больших файлов используйте `--split-size`.
-- После загрузки дождитесь, пока YouTube обработает видео в HD.
+- После загрузки дождитесь, пока YouTube обработает видео в SD.
 - Видео, созданные старыми версиями скрипта, по-прежнему читаются.
 
 
@@ -157,6 +157,6 @@ All flags and scenarios are described in [instructions_english.md](instructions_
 
 - The video is much larger than the file: by default 1 MB of data ≈ 53 seconds of video. A 20 MB file ≈ 17 minutes of video (~174 MB on YouTube).
 - YouTube may refuse very long videos (the limit depends on the account). Use `--split-size` for large files.
-- After uploading, wait until YouTube finishes processing the video in HD.
+- After uploading, wait until YouTube finishes processing the video in SD.
 - Videos made by older versions of the script can still be read.
 - Console messages of the script are currently in Russian.
