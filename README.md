@@ -78,7 +78,12 @@ python file2video.py decode папка_с_частями restored --password "ф
 ---
 ---
 ---
-
+---
+---
+---
+---
+---
+---
 
 
 
